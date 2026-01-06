@@ -1,0 +1,56 @@
+{
+  "name": "@abakus/directus-nextjs",
+  "version": "1.0.0",
+  "description": "Type-safe Directus utilities and query interface for Next.js",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./client": {
+      "types": "./dist/client.d.ts",
+      "import": "./dist/client.js"
+    },
+    "./hooks": {
+      "types": "./dist/hooks.d.ts",
+      "import": "./dist/hooks.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "node tests/run-all.js",
+    "type-check": "tsc --noEmit",
+    "generate-types": "node src/generate-types.js"
+  },
+  "keywords": [
+    "directus",
+    "nextjs",
+    "typescript",
+    "type-safe",
+    "query-builder",
+    "cms"
+  ],
+  "author": "Abakus Akademie",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "next": "^14.0.0 || ^15.0.0"
+  },
+  "dependencies": {
+    "@directus/sdk": "^18.0.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "typescript": "^5.3.0"
+  }
+}
